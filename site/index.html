@@ -3,21 +3,27 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ClipBind PDF — クリップボードの画像をまとめて PDF に</title>
-<meta name="description" content="Windows のクリップボード履歴 (Win+V) にある画像を、コピーした順にまとめて 1 つの PDF に。無料・オフラインで動く Windows アプリ。">
+<title>ClipBind PDF — スクショ・コピーした画像をまとめて 1 つの PDF に (Windows 無料)</title>
+<meta name="description" content="ClipBind PDF は、Windows のクリップボード履歴 (Win+V) にある画像やスクリーンショットを、コピーした順にまとめて 1 つの PDF にする無料アプリ。画像を 1 枚ずつ保存する必要はありません。オフラインで動き、画像はアップロードしません。">
 <meta name="theme-color" content="#e6e4dd" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#141516" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://clipbind-pdf.vercel.app/">
+<link rel="alternate" hreflang="ja" href="https://clipbind-pdf.vercel.app/">
+<link rel="alternate" hreflang="en" href="https://clipbind-pdf.vercel.app/en/">
+<link rel="alternate" hreflang="x-default" href="https://clipbind-pdf.vercel.app/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="ClipBind PDF">
+<meta property="og:site_name" content="ClipBind PDF">
+<meta property="og:title" content="ClipBind PDF — コピーした画像をまとめて PDF に">
 <meta property="og:description" content="Windows のクリップボード履歴にある画像をまとめて 1 つの PDF に。無料・オフラインで使えます。">
+<meta property="og:url" content="https://clipbind-pdf.vercel.app/">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="en_US">
 <meta property="og:image" content="https://clipbind-pdf.vercel.app/assets/og-clipbind.png">
 <meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="ClipBind PDF。クリップボードの画像をまとめて1つのPDFに。Windows 10 / 11 対応。">
-<meta property="og:url" content="https://clipbind-pdf.vercel.app/">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="canonical" href="https://clipbind-pdf.vercel.app/">
 <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
 <link rel="icon" href="/assets/icon-32.png" type="image/png" sizes="32x32">
 <link rel="icon" href="/assets/icon-64.png" type="image/png" sizes="64x64">
@@ -25,15 +31,111 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=BIZ+UDGothic:wght@400;700&family=DotGothic16&display=swap" rel="stylesheet">
-<script>
-  // 言語: 保存した選択 → ブラウザの言語
-  (function () {
-    var l = null;
-    try { l = localStorage.getItem('lang'); } catch (e) {}
-    if (l !== 'ja' && l !== 'en') l = /^ja\b/i.test(navigator.language || '') ? 'ja' : 'en';
-    document.documentElement.setAttribute('data-lang', l);
-    document.documentElement.lang = l;
-  })();
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "SoftwareApplication",
+   "@id": "https://clipbind-pdf.vercel.app/#app",
+   "name": "ClipBind PDF",
+   "alternateName": "ClipBind-PDF",
+   "url": "https://clipbind-pdf.vercel.app/",
+   "description": "Windows のクリップボード履歴 (Win+V) にある画像やスクリーンショットを、コピーした順にまとめて 1 つの PDF にするアプリ。",
+   "applicationCategory": "UtilitiesApplication",
+   "operatingSystem": "Windows 10 (1809+), Windows 11 (64-bit)",
+   "softwareVersion": "1.2.1",
+   "inLanguage": [
+    "ja",
+    "en"
+   ],
+   "isAccessibleForFree": true,
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "JPY"
+   },
+   "downloadUrl": "https://github.com/Kou-256/ClipBind-PDF/releases/latest",
+   "installUrl": "https://github.com/Kou-256/ClipBind-PDF/releases/latest",
+   "screenshot": "https://clipbind-pdf.vercel.app/assets/app-ja.png",
+   "image": "https://clipbind-pdf.vercel.app/assets/icon-128.png",
+   "featureList": [
+    "コピーした画像を自動で追加",
+    "クリップボード履歴 (Win+V) からまとめて取り込み",
+    "ドラッグで並べ替え・回転・元に戻す",
+    "A3・A4・A5・B4・B5・Letter・Legal・Tabloid・はがき、または画像サイズのページ",
+    "画質 3 段階 (高画質・標準・軽量)",
+    "オフラインで動作し、画像をアップロードしない"
+   ],
+   "license": "https://github.com/Kou-256/ClipBind-PDF/blob/main/LICENSE",
+   "sameAs": [
+    "https://github.com/Kou-256/ClipBind-PDF"
+   ]
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://clipbind-pdf.vercel.app/#website",
+   "url": "https://clipbind-pdf.vercel.app/",
+   "name": "ClipBind PDF",
+   "inLanguage": "ja"
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://clipbind-pdf.vercel.app/#faq",
+   "inLanguage": "ja",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "スクリーンショットを複数まとめて 1 つの PDF にできますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "できます。Win+Shift+S で撮ったスクリーンショットを、画像ファイルとして 1 枚ずつ保存しなくても、クリップボード履歴からコピーした順にまとめて取り込み、そのまま 1 つの PDF に保存できます。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "本当に無料ですか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "無料です。広告や課金もありません。ソースコードは MIT ライセンスで GitHub に公開しています。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "画像がインターネットに送信されることはありますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "ありません。PDF の作成はすべてお使いのパソコンの中で行い、画像はどこにもアップロードしません。オンラインの PDF 変換サービスに画像を渡したくない場合にも使えます。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "［クリップボード履歴から取り込み］で画像が出てきません。",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Windows の［設定］→［システム］→［クリップボード］→［クリップボードの履歴］をオンにしてください。オフのときはアプリが設定画面を案内します。履歴がオンになる前にコピーした画像は取り込めません。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "どんな画像や用紙サイズに対応していますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "クリップボードの画像のほか、PNG・JPEG・BMP・GIF・TIFF のファイルをドラッグ＆ドロップで追加できます。用紙は A3・A4・A5・B4・B5・Letter・Legal・Tabloid・はがき、または画像と同じサイズのページから選べ、縦横は画像ごとに自動で選びます。画質は高画質・標準・軽量の 3 段階です。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Mac やスマートフォンでも使えますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "いいえ。Windows 10 (1809 以降) / Windows 11 の 64 ビット版専用です。.NET を別途インストールする必要はありません。"
+     }
+    }
+   ]
+  }
+ ]
+}
 </script>
 <style>
   :root {
@@ -89,10 +191,6 @@
   :focus-visible { outline: 2px solid var(--red); outline-offset: 3px; border-radius: 2px; }
   img, svg { display: block; }
 
-  /* 言語切替: 選んでいない方を隠す */
-  :root[data-lang="ja"] [lang="en"]:not(html),
-  :root[data-lang="en"] [lang="ja"]:not(html) { display: none !important; }
-
   /* ---------- カウンター上のナビ ---------- */
   .top {
     display: flex; align-items: center; justify-content: flex-end; gap: 18px;
@@ -100,11 +198,13 @@
     font-size: 14px;
   }
   .lang { display: inline-flex; border: 1px solid var(--counter-ink-2); border-radius: 999px; padding: 2px; }
-  .lang button {
-    font: 400 13px/1 var(--dot); color: var(--counter-ink); background: none; border: 0;
-    padding: 7px 12px; border-radius: 999px; cursor: pointer; letter-spacing: .04em;
+  .lang a {
+    font: 400 13px/1 var(--dot); color: var(--counter-ink); text-decoration: none;
+    padding: 7px 12px; border-radius: 999px; letter-spacing: .04em;
   }
-  .lang button[aria-pressed="true"] { background: var(--counter-ink); color: var(--counter); }
+  .lang a:hover { text-decoration: underline; }
+  .lang a[aria-current="page"] { background: var(--counter-ink); color: var(--counter); }
+  .lang a[aria-current="page"]:hover { text-decoration: none; }
   .top a.gh { display: inline-flex; align-items: center; gap: 8px; text-decoration: none; color: var(--counter-ink); }
   .top a.gh:hover { text-decoration: underline; }
   .top a.gh svg { width: 18px; height: 18px; }
@@ -249,6 +349,25 @@
   .note b { font-family: var(--dot); font-weight: 400; display: block; font-size: 15px; color: var(--ink); }
   .note p { margin: 2px 0 0; color: var(--ink-2); }
 
+  /* よくある質問 */
+  .faq { margin: 0; padding: 0; }
+  .faq details { border-bottom: 1px dashed var(--rule); padding: 4px 0; }
+  .faq details:last-child { border-bottom: 0; }
+  .faq summary {
+    cursor: pointer; list-style: none; display: grid; grid-template-columns: 26px 1fr 18px; gap: 8px;
+    padding: 9px 0; font: 400 15px/1.5 var(--dot); color: var(--ink);
+  }
+  .faq summary::-webkit-details-marker { display: none; }
+  .faq summary::before { content: "Q."; color: var(--red); }
+  .faq summary::after { content: "+"; text-align: right; color: var(--ink-2); }
+  .faq details[open] summary::after { content: "−"; }
+  .faq .a { margin: 0 0 10px 34px; font-size: 14px; line-height: 1.75; color: var(--ink-2); }
+  .faq .a p { margin: 0 0 6px; }
+  .faq .a kbd {
+    font: 400 13px/1 var(--dot); color: var(--ink); background: var(--paper-edge);
+    border: 1px solid var(--rule); border-bottom-width: 2px; border-radius: 4px; padding: 3px 6px; white-space: nowrap;
+  }
+
   /* フッター */
   .foot { text-align: center; }
   .barcode { display: block; width: 100%; max-width: 320px; margin: 4px auto 6px; color: var(--ink); text-decoration: none; }
@@ -279,8 +398,8 @@
 
 <header class="top">
   <div class="lang" role="group" aria-label="Language / 言語">
-    <button type="button" data-set-lang="ja" aria-pressed="true">日本語</button>
-    <button type="button" data-set-lang="en" aria-pressed="false">EN</button>
+    <a href="/" hreflang="ja" lang="ja" aria-current="page">日本語</a>
+    <a href="/en/" hreflang="en" lang="en">EN</a>
   </div>
   <a class="gh" href="https://github.com/Kou-256/ClipBind-PDF">
     <svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8a8 8 0 0 0 5.47 7.59c.4.07.55-.17.55-.38v-1.33c-2.23.48-2.7-1.07-2.7-1.07-.36-.92-.89-1.17-.89-1.17-.73-.5.06-.49.06-.49.8.06 1.23.83 1.23.83.71 1.22 1.87.87 2.33.66.07-.52.28-.87.5-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48v2.2c0 .21.15.46.55.38A8 8 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
@@ -298,7 +417,7 @@
     <img src="/assets/icon-128.png" alt="" width="40" height="40">
     <div>
       <p class="name">ClipBind PDF</p>
-      <p class="tag"><span lang="ja">Windows 用・無料</span><span lang="en">For Windows · Free</span></p>
+      <p class="tag"><span lang="ja">Windows 用・無料</span></p>
     </div>
     <div class="meta num">
       <span id="now">2026/11/24 12:00</span>
@@ -312,11 +431,11 @@
   <div class="ln" style="--i:2">
     <h1>
       <span lang="ja">さっきコピーした画像、<br>まとめて PDF に。</span>
-      <span lang="en">Everything you copied, bound into one PDF.</span>
+      
     </h1>
     <p class="lede">
       <span lang="ja"><kbd>Win</kbd>+<kbd>V</kbd> のクリップボード履歴から、コピーした順にまとめて取り込み。1 枚ずつ保存する手間はもういりません。</span>
-      <span lang="en">Pull every image from your <kbd>Win</kbd>+<kbd>V</kbd> clipboard history at once, in the order you copied them. No more saving screenshots one by one.</span>
+      
     </p>
   </div>
 
@@ -324,28 +443,28 @@
 
   <!-- ===== 取り込み明細 (表示例) ===== -->
   <p class="src ln" style="--i:3">
-    <span><span lang="ja">取込 Win+V 履歴</span><span lang="en">Win+V history</span></span>
-    <span class="num"><span lang="ja">4 点</span><span lang="en">4 items</span></span>
+    <span><span lang="ja">取込 Win+V 履歴</span></span>
+    <span class="num"><span lang="ja">4 点</span></span>
   </p>
-  <ol class="items" aria-label="Example">
+  <ol class="items" aria-label="取り込んだ画像 (表示例)">
     <li class="item ln" style="--i:4">
       <svg viewBox="0 0 46 32" aria-hidden="true"><rect x=".5" y=".5" width="45" height="31" fill="#fff" stroke="currentColor"/><rect x="1" y="1" width="44" height="7" fill="currentColor"/><path d="M5 12h30M5 16h24M5 20h28" stroke="currentColor" stroke-width="1.6" opacity=".45"/><path d="M30 28v-5M34 28v-8M38 28v-4M42 28v-9" stroke="currentColor" stroke-width="2.4"/></svg>
-      <span class="t"><span lang="ja">スクリーンショット</span><span lang="en">Screenshot</span><small class="num" data-ago="12">12:00 · 1280 × 800</small></span>
+      <span class="t"><span lang="ja">スクリーンショット</span><small class="num" data-ago="12">12:00 · 1280 × 800</small></span>
       <span class="q num">p.1</span>
     </li>
     <li class="item ln" style="--i:5">
       <svg viewBox="0 0 46 32" aria-hidden="true"><rect x=".5" y=".5" width="45" height="31" fill="#fff" stroke="currentColor"/><rect x="1" y="1" width="44" height="7" fill="currentColor" opacity=".7"/><path d="M5 12h34M5 16h20M5 20h30" stroke="currentColor" stroke-width="1.6" opacity=".45"/><path d="M31 28v-3M35 28v-6M39 28v-4M43 28v-7" stroke="currentColor" stroke-width="2.4"/></svg>
-      <span class="t"><span lang="ja">ブラウザの画像</span><span lang="en">Image from a browser</span><small class="num" data-ago="9">12:03 · 1280 × 800</small></span>
+      <span class="t"><span lang="ja">ブラウザの画像</span><small class="num" data-ago="9">12:03 · 1280 × 800</small></span>
       <span class="q num">p.2</span>
     </li>
     <li class="item ln" style="--i:6">
       <svg viewBox="0 0 46 32" aria-hidden="true"><rect x="12.5" y=".5" width="21" height="31" fill="#fff" stroke="currentColor"/><rect x="13" y="1" width="20" height="5" fill="currentColor"/><path d="M15 10h16M15 13h12M15 16h14M15 19h10" stroke="currentColor" stroke-width="1.4" opacity=".45"/><path d="M24 29v-4M27 29v-6M30 29v-3" stroke="currentColor" stroke-width="2"/></svg>
-      <span class="t"><span lang="ja">レシートの写真</span><span lang="en">Photo of a receipt</span><small class="num" data-ago="6">12:06 · 800 × 1100</small></span>
+      <span class="t"><span lang="ja">レシートの写真</span><small class="num" data-ago="6">12:06 · 800 × 1100</small></span>
       <span class="q num">p.3</span>
     </li>
     <li class="item ln" style="--i:7">
       <svg viewBox="0 0 46 32" aria-hidden="true"><rect x=".5" y=".5" width="45" height="31" fill="#fff" stroke="currentColor"/><rect x="1" y="1" width="44" height="7" fill="currentColor" opacity=".55"/><path d="M5 12h26M5 16h32M5 20h18" stroke="currentColor" stroke-width="1.6" opacity=".45"/><path d="M30 28v-6M34 28v-3M38 28v-8M42 28v-5" stroke="currentColor" stroke-width="2.4"/></svg>
-      <span class="t"><span lang="ja">スライド</span><span lang="en">Slide</span><small class="num" data-ago="2">12:10 · 1280 × 800</small></span>
+      <span class="t"><span lang="ja">スライド</span><small class="num" data-ago="2">12:10 · 1280 × 800</small></span>
       <span class="q num">p.4</span>
     </li>
   </ol>
@@ -353,11 +472,11 @@
   <hr class="rule thin">
 
   <div class="ln" style="--i:8">
-    <div class="sub num"><span><span lang="ja">小計</span><span lang="en">Subtotal</span></span><span><span lang="ja">4 ページ</span><span lang="en">4 pages</span></span></div>
-    <div class="sub num"><span><span lang="ja">用紙</span><span lang="en">Paper</span></span><span><span lang="ja">A4・縦横自動</span><span lang="en">A4, auto orientation</span></span></div>
+    <div class="sub num"><span><span lang="ja">小計</span></span><span><span lang="ja">4 ページ</span></span></div>
+    <div class="sub num"><span><span lang="ja">用紙</span></span><span><span lang="ja">A4・縦横自動</span></span></div>
   </div>
   <div class="total ln" style="--i:9">
-    <span class="k"><span lang="ja">合計</span><span lang="en">TOTAL</span></span>
+    <span class="k"><span lang="ja">合計</span></span>
     <span class="v num">1<span class="unit">PDF</span></span>
   </div>
 
@@ -365,47 +484,47 @@
   <div class="ln" style="--i:10">
     <a class="buy" href="https://github.com/Kou-256/ClipBind-PDF/releases/download/v1.2.1/ClipBindPDF-Setup-1.2.1.exe">
       <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 19h16"/></svg>
-      <span lang="ja">無料でダウンロード</span><span lang="en">Download for free</span>
+      <span lang="ja">無料でダウンロード</span>
     </a>
     <p class="buy-sub">
       <span lang="ja">Windows 10 / 11 (64 ビット)・インストーラー 約 40 MB</span>
-      <span lang="en">Windows 10 / 11 (64-bit) · installer, about 40 MB</span>
+      
     </p>
   </div>
 
   <div class="cut" aria-hidden="true">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M8.6 7.6 20 18M8.6 16.4 20 6"/></svg>
-    <span lang="ja">キリトリ</span><span lang="en">CUT HERE</span>
+    <span lang="ja">キリトリ</span>
   </div>
 
   <div class="later">
 
   <!-- ===== 使い方 ===== -->
   <section aria-labelledby="h-how">
-    <h2 id="h-how" class="ln"><span lang="ja">ご利用方法</span><span lang="en">How it works</span></h2>
+    <h2 id="h-how" class="ln"><span lang="ja">ご利用方法</span></h2>
     <ol class="steps">
       <li class="ln">
         <div>
-          <b><span lang="ja">画像をコピーする</span><span lang="en">Copy images</span></b>
-          <p><span lang="ja"><kbd>Win</kbd>+<kbd>Shift</kbd>+<kbd>S</kbd> のスクリーンショットや、ブラウザの「画像をコピー」など。いつものやり方で大丈夫です。</span><span lang="en">Screenshots with <kbd>Win</kbd>+<kbd>Shift</kbd>+<kbd>S</kbd>, "Copy image" in a browser — however you usually copy.</span></p>
+          <b><span lang="ja">画像をコピーする</span></b>
+          <p><span lang="ja"><kbd>Win</kbd>+<kbd>Shift</kbd>+<kbd>S</kbd> のスクリーンショットや、ブラウザの「画像をコピー」など。いつものやり方で大丈夫です。</span></p>
         </div>
       </li>
       <li class="ln">
         <div>
-          <b><span lang="ja">履歴からまとめて取り込む</span><span lang="en">Import the history</span></b>
-          <p><span lang="ja">［クリップボード履歴から取り込み］を押すと、Win+V に残っている画像がコピーした順に並びます。アプリを開いたままなら、コピーするたびに自動で追加されます。</span><span lang="en">Press [Import clipboard history] and the images still in Win+V line up in the order you copied them. With the app open, each new copy is added automatically.</span></p>
+          <b><span lang="ja">履歴からまとめて取り込む</span></b>
+          <p><span lang="ja">［クリップボード履歴から取り込み］を押すと、Win+V に残っている画像がコピーした順に並びます。アプリを開いたままなら、コピーするたびに自動で追加されます。</span></p>
         </div>
       </li>
       <li class="ln">
         <div>
-          <b><span lang="ja">並べ替える</span><span lang="en">Arrange</span></b>
-          <p><span lang="ja">ドラッグで順番を入れ替え、回転・削除もその場で。消しても［元に戻す］で取り消せます。</span><span lang="en">Drag to reorder, rotate or remove. Removed something by mistake? Undo brings it back.</span></p>
+          <b><span lang="ja">並べ替える</span></b>
+          <p><span lang="ja">ドラッグで順番を入れ替え、回転・削除もその場で。消しても［元に戻す］で取り消せます。</span></p>
         </div>
       </li>
       <li class="ln">
         <div>
-          <b><span lang="ja">PDF を作成</span><span lang="en">Create the PDF</span></b>
-          <p><span lang="ja">ボタンひとつで保存。保存先は最初はダウンロード フォルダーです。</span><span lang="en">One button saves it — to your Downloads folder unless you choose another.</span></p>
+          <b><span lang="ja">PDF を作成</span></b>
+          <p><span lang="ja">ボタンひとつで保存。保存先は最初はダウンロード フォルダーです。</span></p>
         </div>
       </li>
     </ol>
@@ -415,12 +534,11 @@
 
   <!-- ===== 控え ===== -->
   <section aria-labelledby="h-copy">
-    <h2 id="h-copy" class="ln"><span lang="ja">お客様控え</span><span lang="en">Customer copy</span><small><span lang="ja">アプリの画面</span><span lang="en">The app</span></small></h2>
+    <h2 id="h-copy" class="ln"><span lang="ja">お客様控え</span><small><span lang="ja">アプリの画面</span></small></h2>
     <figure class="copy ln">
       <button type="button" aria-pressed="false" id="copyBtn">
         <img lang="ja" src="/assets/app-ja.png" width="2120" height="1400" loading="lazy" alt="ClipBind PDF の画面。4 枚の画像が並び、右下に［PDF を作成］ボタン">
-        <img lang="en" src="/assets/app-en.png" width="2120" height="1400" loading="lazy" alt="The ClipBind PDF window with four images in the list and the Create PDF button at the bottom right">
-      </button>
+        </button>
     </figure>
   </section>
 
@@ -428,43 +546,82 @@
 
   <!-- ===== ご利用明細 ===== -->
   <section aria-labelledby="h-bill">
-    <h2 id="h-bill" class="ln"><span lang="ja">ご利用明細</span><span lang="en">What's included</span></h2>
+    <h2 id="h-bill" class="ln"><span lang="ja">ご利用明細</span></h2>
     <ul class="bill">
-      <li class="ln"><div class="lead"><span><span lang="ja">コピーした画像を自動で追加</span><span lang="en">Auto-add copied images</span></span><span class="fill"></span><span class="p num">¥0</span></div></li>
-      <li class="ln"><div class="lead"><span><span lang="ja">クリップボード履歴から取り込み</span><span lang="en">Import clipboard history</span></span><span class="fill"></span><span class="p num">¥0</span></div><small><span lang="ja">同じ画像は重複して追加しません</span><span lang="en">Duplicates are skipped</span></small></li>
-      <li class="ln"><div class="lead"><span><span lang="ja">並べ替え・回転・元に戻す</span><span lang="en">Reorder, rotate, undo</span></span><span class="fill"></span><span class="p num">¥0</span></div></li>
-      <li class="ln"><div class="lead"><span><span lang="ja">A3・A4・B4・B5・Letter など / 画像サイズ</span><span lang="en">A3, A4, B4, B5, Letter… or image size</span></span><span class="fill"></span><span class="p num">¥0</span></div><small><span lang="ja">用紙は画像ごとに縦横を自動で選び、余白 10 mm</span><span lang="en">Portrait or landscape is picked per image, 10 mm margins</span></small></li>
-      <li class="ln"><div class="lead"><span><span lang="ja">画質 3 段階</span><span lang="en">Three quality levels</span></span><span class="fill"></span><span class="p num">¥0</span></div><small><span lang="ja">高画質・標準・軽量 (メール添付向け)</span><span lang="en">High, Standard, Small (for email)</span></small></li>
-      <li class="ln"><div class="lead"><span><span lang="ja">ファイル名の自動命名</span><span lang="en">Automatic file names</span></span><span class="fill"></span><span class="p num">¥0</span></div><small><span lang="ja">{date}・{time}・{pages} を使ったテンプレート。確認なしですぐ保存も可</span><span lang="en">Templates with {date}, {time}, {pages}; optional save-without-asking</span></small></li>
-      <li class="ln"><div class="lead"><span><span lang="ja">ライト / ダーク・日本語 / English</span><span lang="en">Light / dark · Japanese / English</span></span><span class="fill"></span><span class="p num">¥0</span></div></li>
+      <li class="ln"><div class="lead"><span><span lang="ja">コピーした画像を自動で追加</span></span><span class="fill"></span><span class="p num">¥0</span></div></li>
+      <li class="ln"><div class="lead"><span><span lang="ja">クリップボード履歴から取り込み</span></span><span class="fill"></span><span class="p num">¥0</span></div><small><span lang="ja">同じ画像は重複して追加しません</span></small></li>
+      <li class="ln"><div class="lead"><span><span lang="ja">並べ替え・回転・元に戻す</span></span><span class="fill"></span><span class="p num">¥0</span></div></li>
+      <li class="ln"><div class="lead"><span><span lang="ja">A3・A4・B4・B5・Letter など / 画像サイズ</span></span><span class="fill"></span><span class="p num">¥0</span></div><small><span lang="ja">用紙は画像ごとに縦横を自動で選び、余白 10 mm</span></small></li>
+      <li class="ln"><div class="lead"><span><span lang="ja">画質 3 段階</span></span><span class="fill"></span><span class="p num">¥0</span></div><small><span lang="ja">高画質・標準・軽量 (メール添付向け)</span></small></li>
+      <li class="ln"><div class="lead"><span><span lang="ja">ファイル名の自動命名</span></span><span class="fill"></span><span class="p num">¥0</span></div><small><span lang="ja">{date}・{time}・{pages} を使ったテンプレート。確認なしですぐ保存も可</span></small></li>
+      <li class="ln"><div class="lead"><span><span lang="ja">ライト / ダーク・日本語 / English</span></span><span class="fill"></span><span class="p num">¥0</span></div></li>
     </ul>
     <hr class="rule thin">
-    <div class="pay num ln"><span><span lang="ja">お支払い</span><span lang="en">You pay</span></span><span class="v">¥0</span></div>
+    <div class="pay num ln"><span><span lang="ja">お支払い</span></span><span class="v">¥0</span></div>
   </section>
 
   <hr class="rule">
 
   <!-- ===== ご注意 ===== -->
   <section aria-labelledby="h-notes">
-    <h2 id="h-notes" class="ln"><span lang="ja">ご注意</span><span lang="en">Good to know</span></h2>
+    <h2 id="h-notes" class="ln"><span lang="ja">ご注意</span></h2>
     <ul class="notes">
       <li class="note ln">
-        <b><span lang="ja">画像はパソコンの外に出ません</span><span lang="en">Your images never leave your PC</span></b>
-        <p><span lang="ja">すべてお使いのパソコンの中で処理します。どこにもアップロードしません。</span><span lang="en">Everything happens on your computer. Nothing is uploaded anywhere.</span></p>
+        <b><span lang="ja">画像はパソコンの外に出ません</span></b>
+        <p><span lang="ja">すべてお使いのパソコンの中で処理します。どこにもアップロードしません。</span></p>
       </li>
       <li class="note ln">
-        <b><span lang="ja">クリップボード履歴をオンに</span><span lang="en">Turn on clipboard history</span></b>
-        <p><span lang="ja">取り込みには Windows の［設定］→［システム］→［クリップボード］→［クリップボードの履歴］がオンになっている必要があります。オフのときはアプリが設定画面を案内します。</span><span lang="en">Importing needs Settings → System → Clipboard → Clipboard history turned on. If it's off, the app takes you to the setting.</span></p>
+        <b><span lang="ja">クリップボード履歴をオンに</span></b>
+        <p><span lang="ja">取り込みには Windows の［設定］→［システム］→［クリップボード］→［クリップボードの履歴］がオンになっている必要があります。オフのときはアプリが設定画面を案内します。</span></p>
       </li>
       <li class="note ln">
-        <b><span lang="ja">「Windows によって PC が保護されました」と出たら</span><span lang="en">If you see "Windows protected your PC"</span></b>
-        <p><span lang="ja">インストーラーにコード署名をしていないため表示されることがあります。［詳細情報］→［実行］で進めてください。</span><span lang="en">The installer isn't code-signed yet, so SmartScreen may warn. Choose More info → Run anyway.</span></p>
+        <b><span lang="ja">「Windows によって PC が保護されました」と出たら</span></b>
+        <p><span lang="ja">インストーラーにコード署名をしていないため表示されることがあります。［詳細情報］→［実行］で進めてください。</span></p>
       </li>
       <li class="note ln">
-        <b><span lang="ja">動作環境</span><span lang="en">Requirements</span></b>
-        <p><span lang="ja">Windows 10 (1809 以降) / Windows 11、64 ビット。.NET の追加インストールは不要です。</span><span lang="en">Windows 10 (1809 or later) or Windows 11, 64-bit. No separate .NET install needed.</span></p>
+        <b><span lang="ja">動作環境</span></b>
+        <p><span lang="ja">Windows 10 (1809 以降) / Windows 11、64 ビット。.NET の追加インストールは不要です。</span></p>
       </li>
     </ul>
+  </section>
+
+  <hr class="rule">
+
+  <!-- ===== よくある質問 ===== -->
+  <section aria-labelledby="h-faq">
+    <h2 id="h-faq" class="ln"><span lang="ja">よくある質問</span></h2>
+    <div class="faq">
+      <details lang="ja" class="ln">
+        <summary>スクリーンショットを複数まとめて 1 つの PDF にできますか？</summary>
+        <div class="a"><p>できます。<kbd>Win</kbd>+<kbd>Shift</kbd>+<kbd>S</kbd> で撮ったスクリーンショットを、画像ファイルとして 1 枚ずつ保存しなくても、クリップボード履歴からコピーした順にまとめて取り込み、そのまま 1 つの PDF に保存できます。</p></div>
+      </details>
+      
+      <details lang="ja" class="ln">
+        <summary>本当に無料ですか？</summary>
+        <div class="a"><p>無料です。広告や課金もありません。ソースコードは MIT ライセンスで GitHub に公開しています。</p></div>
+      </details>
+      
+      <details lang="ja" class="ln">
+        <summary>画像がインターネットに送信されることはありますか？</summary>
+        <div class="a"><p>ありません。PDF の作成はすべてお使いのパソコンの中で行い、画像はどこにもアップロードしません。オンラインの PDF 変換サービスに画像を渡したくない場合にも使えます。</p></div>
+      </details>
+      
+      <details lang="ja" class="ln">
+        <summary>［クリップボード履歴から取り込み］で画像が出てきません。</summary>
+        <div class="a"><p>Windows の［設定］→［システム］→［クリップボード］→［クリップボードの履歴］をオンにしてください。オフのときはアプリが設定画面を案内します。履歴がオンになる前にコピーした画像は取り込めません。</p></div>
+      </details>
+      
+      <details lang="ja" class="ln">
+        <summary>どんな画像や用紙サイズに対応していますか？</summary>
+        <div class="a"><p>クリップボードの画像のほか、PNG・JPEG・BMP・GIF・TIFF のファイルをドラッグ＆ドロップで追加できます。用紙は A3・A4・A5・B4・B5・Letter・Legal・Tabloid・はがき、または画像と同じサイズのページから選べ、縦横は画像ごとに自動で選びます。画質は高画質・標準・軽量の 3 段階です。</p></div>
+      </details>
+      
+      <details lang="ja" class="ln">
+        <summary>Mac やスマートフォンでも使えますか？</summary>
+        <div class="a"><p>いいえ。Windows 10 (1809 以降) / Windows 11 の 64 ビット版専用です。.NET を別途インストールする必要はありません。</p></div>
+      </details>
+      
+    </div>
   </section>
 
   <hr class="rule">
@@ -475,13 +632,13 @@
       <svg id="bars" viewBox="0 0 200 58" preserveAspectRatio="none" aria-hidden="true"></svg>
       <span class="code">CLIPBIND-PDF-1.2.1</span>
     </a>
-    <p class="thanks ln"><span lang="ja">またのご利用をお待ちしております</span><span lang="en">Thank you. Come again.</span></p>
+    <p class="thanks ln"><span lang="ja">またのご利用をお待ちしております</span></p>
     <p class="small ln">
-      <a href="https://github.com/Kou-256/ClipBind-PDF"><span lang="ja">ソースコード (GitHub)</span><span lang="en">Source code on GitHub</span></a>
+      <a href="https://github.com/Kou-256/ClipBind-PDF"><span lang="ja">ソースコード (GitHub)</span></a>
       ·
-      <a href="https://github.com/Kou-256/ClipBind-PDF/releases"><span lang="ja">リリース一覧</span><span lang="en">All releases</span></a>
+      <a href="https://github.com/Kou-256/ClipBind-PDF/releases"><span lang="ja">リリース一覧</span></a>
       ·
-      <a href="https://github.com/Kou-256/ClipBind-PDF/blob/main/LICENSE"><span lang="ja">MIT ライセンス</span><span lang="en">MIT License</span></a>
+      <a href="https://github.com/Kou-256/ClipBind-PDF/blob/main/LICENSE"><span lang="ja">MIT ライセンス</span></a>
     </p>
   </footer>
 
@@ -489,30 +646,10 @@
 </main>
 </div>
 
-<p class="bottom"><span lang="ja">このページの明細は表示例です。</span><span lang="en">The items on this receipt are an example.</span></p>
+<p class="bottom"><span lang="ja">このページの明細は表示例です。</span></p>
 
 <script>
   (function () {
-    var root = document.documentElement;
-    var titles = {
-      ja: 'ClipBind PDF — クリップボードの画像をまとめて PDF に',
-      en: 'ClipBind PDF — Combine clipboard images into one PDF'
-    };
-    function setLang(l, save) {
-      root.setAttribute('data-lang', l);
-      root.lang = l;
-      document.title = titles[l];
-      document.querySelectorAll('[data-set-lang]').forEach(function (b) {
-        b.setAttribute('aria-pressed', String(b.getAttribute('data-set-lang') === l));
-      });
-      document.querySelector('.items').setAttribute('aria-label', l === 'ja' ? '取り込んだ画像 (表示例)' : 'Imported images (example)');
-      if (save) { try { localStorage.setItem('lang', l); } catch (e) {} }
-    }
-    document.querySelectorAll('[data-set-lang]').forEach(function (b) {
-      b.addEventListener('click', function () { setLang(b.getAttribute('data-set-lang'), true); });
-    });
-    setLang(root.getAttribute('data-lang') || 'ja', false);
-
     // レシートの日時: 今の時刻と、そこから逆算したコピー時刻
     function pad(n) { return String(n).padStart(2, '0'); }
     function hm(d) { return pad(d.getHours()) + ':' + pad(d.getMinutes()); }

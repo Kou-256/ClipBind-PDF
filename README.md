@@ -63,6 +63,8 @@ powershell -ExecutionPolicy Bypass -File build.ps1   # -> dist\ClipBindPDF-Setup
 
 For a quick run without the installer: `dotnet run -c Release`.
 
+Website: edit `site-src/index.html`, then run `python scripts/build-site.py` to regenerate `site/index.html` (Japanese), `site/en/index.html` (English) and `site/sitemap.xml`.
+
 ## License / ライセンス
 
 [MIT](LICENSE)
