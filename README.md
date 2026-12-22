@@ -1,47 +1,18 @@
-<p align="center"><img src="site/assets/icon-128.png" width="96" height="96" alt="ClipBind PDF icon"></p>
+<h1 align="center"><img src="docs/images/hero.webp" alt="ClipBind PDF — Combine clipboard images into one PDF / コピーした画像を、まとめて1つのPDFに。" width="100%"></h1>
 
-<h1 align="center">ClipBind PDF</h1>
+<p align="center">
+  <a href="https://github.com/Kou-256/ClipBind-PDF/releases/latest"><img src="https://img.shields.io/badge/Download%20for%20Windows-5a3fd0?style=for-the-badge" alt="Download for Windows" /></a>
+  <a href="https://clipbind-pdf.vercel.app"><img src="https://img.shields.io/badge/Website-1d1a3a?style=for-the-badge" alt="Website" /></a>
+</p>
+<p align="center"><a href="#日本語">日本語</a> ・ <a href="#english">English</a></p>
 
-**Combine clipboard images into one PDF — for Windows.**
-クリップボードの画像をまとめて 1 つの PDF にする Windows アプリ。
-
-**Website / ホームページ: https://clipbind-pdf.vercel.app**
-
-[English](#english) · [日本語](#日本語)
-
-![ClipBind PDF](docs/screenshot-en-dark.png)
-
-## Download / ダウンロード
-
-Get the installer from **[Releases](https://github.com/Kou-256/ClipBind-PDF/releases/latest)** (`ClipBindPDF-Setup-x.y.z.exe`).
-No .NET installation needed. Windows 10 (1809) or later, 64-bit.
-
-インストーラーは **[Releases](https://github.com/Kou-256/ClipBind-PDF/releases/latest)** から。.NET のインストールは不要です。Windows 10 (1809) 以降・64 ビット。
-
----
-
-## English
-
-- **Auto-add** — every image you copy (screenshots, images from a browser…) is added to the list automatically.
-- **Import clipboard history** — load all images in your Win+V history at once, in the order you copied them.
-- **Arrange** — drag to reorder, rotate, remove, undo.
-- **Create PDF** — A3, A4, A5, B4, B5, Letter, Legal, Tabloid or postcard paper (portrait/landscape chosen per image), or one page per image size, three quality levels.
-- **Update check** — tells you when a new version is out (once a day, can be turned off in Settings).
-- **Settings** — file name template (`{date}`, `{time}`, `{pages}`), save folder (Downloads by default), save without asking, open after saving.
-- Light / dark theme, Japanese / English UI, crisp on high-DPI and mixed-DPI monitors.
-
-| Shortcut | Action |
-| --- | --- |
-| Ctrl+V | Paste image |
-| Ctrl+H | Import clipboard history |
-| Ctrl+O | Add files |
-| Ctrl+S | Create PDF |
-| Ctrl+Z | Undo remove |
-| Alt+← / → | Move earlier / later |
-| Ctrl+L / Ctrl+R | Rotate left / right |
-| Ctrl+, | Settings |
+<img src="docs/images/flow.webp" alt="Copy images, arrange them, create a PDF / 画像をコピーし、並べ替えて、PDFにする" width="100%">
 
 ## 日本語
+
+コピーした画像を1つのPDFにまとめる、無料のWindowsアプリです。スクリーンショットを続けて撮り、最後に「PDFを作成」を押すだけです。
+
+![ClipBind PDFの画面（日本語・ライト）](docs/screenshot-ja-light.png)
 
 - **自動追加** — 画像をコピーするたびに一覧へ追加（スクリーンショット、ブラウザーの画像など）。
 - **クリップボード履歴から取り込み** — Win+V の履歴にある画像を、コピーした順にまとめて追加。
@@ -51,7 +22,36 @@ No .NET installation needed. Windows 10 (1809) or later, 64-bit.
 - **設定** — ファイル名のテンプレート（`{date}` `{time}` `{pages}`）、保存先（既定はダウンロード）、確認せずに保存、保存後に開く。
 - ライト / ダーク、日本語 / 英語に対応。高 DPI や倍率の違うマルチモニターでもくっきり表示。
 
-![ClipBind PDF (日本語)](docs/screenshot-ja-light.png)
+**ダウンロード:** [Releases](https://github.com/Kou-256/ClipBind-PDF/releases/latest)の `ClipBindPDF-Setup-x.y.z.exe` を実行します。.NETのインストールは不要です。Windows 10 (1809) 以降・64ビットに対応しています。
+
+## English
+
+A free Windows app that combines the images you copy into one PDF. Take your screenshots, then press **Create PDF**.
+
+![ClipBind PDF (English, dark)](docs/screenshot-en-dark.png)
+
+- **Auto-add** — every image you copy (screenshots, images from a browser…) is added to the list automatically.
+- **Import clipboard history** — load all images in your Win+V history at once, in the order you copied them.
+- **Arrange** — drag to reorder, rotate, remove, undo.
+- **Create PDF** — A3, A4, A5, B4, B5, Letter, Legal, Tabloid or postcard paper (portrait/landscape chosen per image), or one page per image size, three quality levels.
+- **Update check** — tells you when a new version is out (once a day, can be turned off in Settings).
+- **Settings** — file name template (`{date}`, `{time}`, `{pages}`), save folder (Downloads by default), save without asking, open after saving.
+- Light / dark theme, Japanese / English UI, crisp on high-DPI and mixed-DPI monitors.
+
+**Download:** run `ClipBindPDF-Setup-x.y.z.exe` from [Releases](https://github.com/Kou-256/ClipBind-PDF/releases/latest). No .NET installation needed. Windows 10 (1809) or later, 64-bit.
+
+## Shortcuts / ショートカット
+
+| Key | Action | 操作 |
+| --- | --- | --- |
+| Ctrl+V | Paste image | 画像を貼り付け |
+| Ctrl+H | Import clipboard history | クリップボード履歴から取り込み |
+| Ctrl+O | Add files | ファイルを追加 |
+| Ctrl+S | Create PDF | PDFを作成 |
+| Ctrl+Z | Undo remove | 削除を元に戻す |
+| Alt+← / → | Move earlier / later | 前へ / 後へ移動 |
+| Ctrl+L / Ctrl+R | Rotate left / right | 左 / 右に回転 |
+| Ctrl+, | Settings | 設定 |
 
 ## Build / ビルド
 
